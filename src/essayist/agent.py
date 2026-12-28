@@ -31,6 +31,7 @@ agent = agents.Agent(
         header_bindings=[agents.MistralApiBinding()],
     ),
     permission_mode="auto",
+    tool_errors="show",
     permission_policy=agents.PermissionPolicy(
         default="allow",
         rules=(agents.PermissionRule(tools=["client.find_publication_pdf"], decision="ask"),),
